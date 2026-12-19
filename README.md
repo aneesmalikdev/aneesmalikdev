@@ -68,6 +68,8 @@ A Google Cloud pipeline that asks four AI engines 20 buyer questions every 6 hou
 
 ### [Weather-Aware Truck Routing](https://github.com/aneesmalikdev/weather-aware-truck-routing)
 
+<a href="https://spotter-full-stack-assiginment-whea.vercel.app/"><img src="https://raw.githubusercontent.com/aneesmalikdev/weather-aware-truck-routing/main/docs/overview.png" width="760" alt="The Weather-Aware Truck Routing app"></a>
+
 A React and Django app that helps a truck driver choose the safest of up to three routes. It takes TomTom's truck routes, reads the Open-Meteo forecast at each checkpoint for the hour the truck will be there, rates the wind, rain, and snow risk, and shows every route on a map. The project has 630+ automated tests.
 
 [Live app](https://spotter-full-stack-assiginment-whea.vercel.app/) · [Source code](https://github.com/aneesmalikdev/weather-aware-truck-routing) · React, TypeScript, Python, Django, TomTom, Open-Meteo, MapLibre
